@@ -18,10 +18,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "http://github.com/alexperrault/passport-trakt.git"
+    "url": "https://github.com/alexperrault/passport-trakt.git"
   },
   "bugs": {
-    "url": "http://github.com/alexperrault/passport-trakt/issues"
+    "url": "https://github.com/alexperrault/passport-trakt/issues"
   },
   "license": "MIT",
   "main": "./lib",
